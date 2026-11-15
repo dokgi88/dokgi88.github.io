@@ -3,39 +3,138 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>FRXMA</title>
+<title>FRXMA: Bắn súng màu neon</title>
+<meta name="description" content="Hấp thụ màu của bạn, né màu còn lại. Game bắn súng neon roguelite chơi một ngón.">
+<link rel="canonical" href="https://dokgi88.github.io/frxma/vi/">
+<link rel="alternate" hreflang="en" href="https://dokgi88.github.io/frxma/">
+<link rel="alternate" hreflang="ko" href="https://dokgi88.github.io/frxma/ko/">
+<link rel="alternate" hreflang="ja" href="https://dokgi88.github.io/frxma/ja/">
+<link rel="alternate" hreflang="zh-Hans" href="https://dokgi88.github.io/frxma/zh-hans/">
+<link rel="alternate" hreflang="zh-Hant" href="https://dokgi88.github.io/frxma/zh-hant/">
+<link rel="alternate" hreflang="es" href="https://dokgi88.github.io/frxma/es/">
+<link rel="alternate" hreflang="de" href="https://dokgi88.github.io/frxma/de/">
+<link rel="alternate" hreflang="fr" href="https://dokgi88.github.io/frxma/fr/">
+<link rel="alternate" hreflang="pt-BR" href="https://dokgi88.github.io/frxma/pt-br/">
+<link rel="alternate" hreflang="ru" href="https://dokgi88.github.io/frxma/ru/">
+<link rel="alternate" hreflang="th" href="https://dokgi88.github.io/frxma/th/">
+<link rel="alternate" hreflang="id" href="https://dokgi88.github.io/frxma/id/">
+<link rel="alternate" hreflang="vi" href="https://dokgi88.github.io/frxma/vi/">
+<link rel="alternate" hreflang="tr" href="https://dokgi88.github.io/frxma/tr/">
+<link rel="icon" href="../img/icon_192.png">
+<link rel="apple-touch-icon" href="../img/icon_192.png">
+<meta name="apple-itunes-app" content="app-id=6824770373">
+<meta name="theme-color" content="#07080f">
+<meta property="og:type" content="website">
+<meta property="og:title" content="FRXMA: Bắn súng màu neon">
+<meta property="og:description" content="Hấp thụ màu của bạn, né màu còn lại. Game bắn súng neon roguelite chơi một ngón.">
+<meta property="og:url" content="https://dokgi88.github.io/frxma/vi/">
+<meta property="og:image" content="https://dokgi88.github.io/frxma/img/og_en.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <style>
-:root { color-scheme: dark; --bg:#07080f; --fg:#e8eaf4; --dim:#9aa3c0; --cyan:#33f4ff; --mag:#ff43b8; }
-body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.65 -apple-system, "Segoe UI", "Apple SD Gothic Neo", "Hiragino Sans", "PingFang SC", "Noto Sans", "Noto Sans KR", "Noto Sans Thai", sans-serif; }
-main { max-width:760px; margin:0 auto; padding:40px 20px 80px; }
+:root { color-scheme: dark; --bg:#07080f; --card:#0f1120; --line:#23264a; --fg:#e8eaf4; --dim:#9aa3c0; --cyan:#33f4ff; --mag:#ff43b8; }
+* { box-sizing:border-box; }
+html { -webkit-text-size-adjust:100%; }
+body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", "Apple SD Gothic Neo", "Hiragino Sans", "PingFang SC", "Noto Sans", "Noto Sans KR", "Noto Sans Thai", sans-serif; }
+body.home { background:radial-gradient(1200px 600px at 50% -10%, #1a0f3a 0%, rgba(7,8,15,0) 70%), var(--bg); }
+main { max-width:760px; margin:0 auto; padding:24px 16px 80px; }
+main.wide { max-width:1040px; }
+img, video { display:block; max-width:100%; }
 .logo { font-weight:800; letter-spacing:2px; line-height:1; }
 .logo .c { color:var(--cyan); text-shadow:0 0 18px rgba(51,244,255,.45); }
 .logo .m { color:var(--mag); text-shadow:0 0 18px rgba(255,67,184,.45); }
-.big { font-size:56px; letter-spacing:4px; margin-top:24px; }
 .small { font-size:28px; }
-.tag { color:var(--dim); letter-spacing:3px; font-size:13px; margin:10px 0 32px; }
 .langs { font-size:13px; color:var(--dim); margin:0 0 8px; line-height:2; }
 .langs a { color:var(--dim); margin-right:12px; text-decoration:none; white-space:nowrap; }
 .langs a.on { color:var(--cyan); }
-h1 { font-size:24px; margin:32px 0 4px; }
-h2 { font-size:17px; margin:26px 0 6px; color:var(--cyan); }
+.hero { text-align:center; padding:28px 0 8px; }
+.hero .mark { width:min(560px, 92%); height:auto; margin:0 auto; }
+.tag { color:var(--dim); letter-spacing:4px; font-size:13px; margin:4px 0 22px; }
+.head { display:flex; gap:14px; align-items:center; justify-content:center; text-align:left; margin:0 auto 14px; }
+.icon { width:72px; height:72px; border-radius:18px; flex:none; box-shadow:0 0 24px rgba(51,244,255,.25); }
+h1 { font-size:22px; line-height:1.3; margin:0; }
+.sub { color:var(--dim); margin:2px 0 0; }
+.promo { font-size:18px; max-width:640px; margin:10px auto 20px; }
+.get { display:flex; flex-wrap:wrap; gap:12px; justify-content:center; margin:0 0 32px; }
+.get a { display:inline-block; line-height:0; border-radius:10px; transition:transform .15s; }
+.get a:hover { transform:translateY(-2px); }
+.get img { height:52px; width:auto; }
+video.trailer { width:100%; aspect-ratio:16/9; border-radius:16px; border:1px solid var(--line); background:#000; box-shadow:0 0 40px rgba(51,244,255,.12); margin:0 0 28px; }
+.strip { display:flex; gap:14px; overflow-x:auto; scroll-snap-type:x mandatory; padding:4px 2px 12px; margin:0 0 20px; }
+.strip img { flex:none; width:min(240px, 62vw); height:auto; aspect-ratio:1320/2868; border-radius:18px; border:1px solid var(--line); scroll-snap-align:start; background:var(--card); }
+.lead { font-size:17px; margin:24px 0 6px; }
+.lead b { display:block; font-size:22px; letter-spacing:1px; margin-bottom:6px; background:linear-gradient(90deg, var(--cyan), var(--mag)); -webkit-background-clip:text; background-clip:text; color:transparent; }
+h2 { font-size:15px; letter-spacing:3px; margin:34px 0 12px; color:var(--cyan); }
+.policy h2 { font-size:17px; letter-spacing:0; margin:26px 0 6px; }
+.feat { list-style:none; padding:0; margin:0; display:grid; grid-template-columns:repeat(auto-fill, minmax(280px, 1fr)); gap:12px; }
+.feat li { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:14px 16px; }
+.feat li::before { content:""; display:block; width:28px; height:3px; border-radius:2px; margin-bottom:10px; background:linear-gradient(90deg, var(--cyan), var(--mag)); }
+.end { text-align:center; margin-top:44px; }
+.end .tag { margin-bottom:18px; }
+footer { margin-top:40px; padding-top:16px; border-top:1px solid var(--line); color:var(--dim); font-size:14px; display:flex; flex-wrap:wrap; gap:6px 18px; }
+footer a { color:inherit; }
 p { margin:0 0 12px; }
 .dim { color:var(--dim); }
 ul { padding-left:18px; }
 a { color:var(--cyan); overflow-wrap:anywhere; }
+@media (max-width:640px) { .get img { height:46px; } .promo { font-size:16px; } }
 </style>
 </head>
-<body>
-<main>
+<body class="home">
+<main class="wide">
 <nav class="langs"><a href="../" lang="en">English</a><a href="../ko/" lang="ko">한국어</a><a href="../ja/" lang="ja">日本語</a><a href="../zh-hans/" lang="zh-hans">简体中文</a><a href="../zh-hant/" lang="zh-hant">繁體中文</a><a href="../es/" lang="es">Español</a><a href="../de/" lang="de">Deutsch</a><a href="../fr/" lang="fr">Français</a><a href="../pt-br/" lang="pt-br">Português (Brasil)</a><a href="../ru/" lang="ru">Русский</a><a href="../th/" lang="th">ไทย</a><a href="../id/" lang="id">Bahasa Indonesia</a><a class="on" href="../vi/" lang="vi">Tiếng Việt</a><a href="../tr/" lang="tr">Türkçe</a></nav>
-<div class="logo big"><span class="c">FR</span>X<span class="m">MA</span></div>
+<section class="hero">
+<img class="mark" src="../img/logo.png" alt="FRXMA" width="1176" height="312">
 <div class="tag">X ALL FREQUENCIES</div>
-<p>Hấp thụ màu của bạn, né màu còn lại. Game bắn súng neon roguelite chơi một ngón.</p>
-<ul>
-<li><a href="../privacy/vi/">Chính sách quyền riêng tư</a></li>
-<li>Liên hệ: <a href="mailto:yeoreum.void@gmail.com">yeoreum.void@gmail.com</a></li>
+<div class="head"><img class="icon" src="../img/icon_192.png" alt="" width="72" height="72"><div><h1>FRXMA: Bắn súng màu neon</h1><p class="sub">Bắn súng neon một ngón tay</p></div></div>
+<p class="promo">Hấp thụ màu của bạn, né màu còn lại và chạm để đổi màu. 20 phi thuyền, 10 trùm, 72 nâng cấp — mỗi lượt một lối chơi mới.</p>
+<div class="get"><a href="https://apps.apple.com/app/id6824770373"><img src="../img/badges/as_vi.svg" alt="Download on the App Store"></a><a href="https://play.google.com/store/apps/details?id=com.dokgi88.frxma"><img src="../img/badges/gp_vi.png" alt="Get it on Google Play"></a></div>
+</section>
+<video class="trailer" src="../video/trailer_en.mp4" poster="../img/og_en.jpg" controls muted playsinline loop preload="none"></video>
+<div class="strip">
+<img src="../img/shots/vi/1.jpg" alt="" loading="lazy" width="480" height="1043">
+<img src="../img/shots/vi/2.jpg" alt="" loading="lazy" width="480" height="1043">
+<img src="../img/shots/vi/3.jpg" alt="" loading="lazy" width="480" height="1043">
+<img src="../img/shots/vi/4.jpg" alt="" loading="lazy" width="480" height="1043">
+<img src="../img/shots/vi/5.jpg" alt="" loading="lazy" width="480" height="1043">
+<img src="../img/shots/vi/6.jpg" alt="" loading="lazy" width="480" height="1043">
+</div>
+<p class="lead"><b>MÀU CỦA BẠN GIỮ BẠN SỐNG SÓT. MÀU CÒN LẠI HẠ GỤC BẠN.</b>FRXMA là game bắn súng roguelite phong cách neon tốc độ cao, chơi chỉ với một ngón tay. Mỗi viên đạn mang một tần số. Đạn cùng màu với bạn sẽ bị hấp thụ — trở thành khiên và vũ khí của bạn. Màu còn lại là chí mạng. Chạm để đổi màu, và cả màn hình đảo ngược trong tích tắc.</p>
+<h2>CÁCH CHƠI</h2>
+<ul class="feat">
+<li>Kéo ở bất kỳ đâu để di chuyển. Chạm để đổi màu. Chỉ có vậy thôi.</li>
+<li>Hút đạn cùng màu để nạp đầy thanh Lăng kính.</li>
+<li>Đạn của bạn gây sát thương gấp đôi lên kẻ địch khác màu.</li>
+<li>Khi thanh đầy, tung ra Vụ nổ lăng kính xé nát kẻ địch và xóa sạch đạn của chúng khỏi màn hình.</li>
+<li>Để đạn khác màu lướt sát qua người để nạp nhanh hơn nữa.</li>
 </ul>
-<p class="dim">© 2026 Yeoreum</p>
+<h2>TÍNH NĂNG</h2>
+<ul class="feat">
+<li>20 phi thuyền, mỗi chiếc có vũ khí riêng — laser, sét dây chuyền, tên lửa tầm nhiệt, mìn, lưỡi boomerang, phân thân gương và nhiều hơn nữa.</li>
+<li>10 trùm, xáo trộn thứ tự mỗi lượt chơi. Trụ đủ lâu, chúng sẽ quay lại với bản cải tiến (MK II, MK III).</li>
+<li>72 thẻ nâng cấp — chọn một thẻ mỗi lần lên cấp và xây dựng một phi thuyền khác nhau mỗi lượt.</li>
+<li>30 nâng cấp vĩnh viễn, mua bằng pha lê và tích lũy riêng cho từng phi thuyền.</li>
+<li>Lượt chơi ngắn mà dồn dập — trùm xuất hiện mỗi 95 giây, một lượt chơi trọn vẹn khoảng 3 đến 6 phút. Thoát giữa chừng và chơi tiếp sau.</li>
+<li>5 mức độ khó và 10 cấp độ màu mở rộng bảng màu lên tới 6 màu.</li>
+<li>Thử thách hằng ngày thưởng pha lê.</li>
+</ul>
+<h2>DÀNH CHO MỌI NGƯỜI CHƠI</h2>
+<ul class="feat">
+<li>Hỗ trợ màu gán cho mỗi màu một hình dạng riêng.</li>
+<li>Có thể chỉnh độ rung và rung màn hình.</li>
+<li>Chơi được khi không có mạng.</li>
+<li>14 ngôn ngữ.</li>
+</ul>
+<h2>CÔNG BẰNG</h2>
+<ul class="feat">
+<li>Quảng cáo là tùy chọn và chỉ có thưởng: thêm một thẻ, hồi sinh một lần hoặc nhân đôi pha lê của lượt chơi. Không banner, không quảng cáo ép buộc.</li>
+<li>Chỉ một gói mua tùy chọn, "Mở khóa tất cả phi thuyền" — mọi phi thuyền cũng có thể mở khóa bằng cách chơi.</li>
+</ul>
+<section class="end">
+<img class="mark" src="../img/logo.png" alt="" width="1176" height="312" loading="lazy" style="width:min(320px,70%);margin:0 auto">
+<div class="tag">X ALL FREQUENCIES</div>
+<div class="get"><a href="https://apps.apple.com/app/id6824770373"><img src="../img/badges/as_vi.svg" alt="Download on the App Store"></a><a href="https://play.google.com/store/apps/details?id=com.dokgi88.frxma"><img src="../img/badges/gp_vi.png" alt="Get it on Google Play"></a></div>
+</section>
+<footer><a href="../privacy/vi/">Chính sách quyền riêng tư</a><span>Liên hệ: <a href="mailto:yeoreum.void@gmail.com">yeoreum.void@gmail.com</a></span><span>© 2026 Yeoreum</span></footer>
 </main>
 </body>
 </html>

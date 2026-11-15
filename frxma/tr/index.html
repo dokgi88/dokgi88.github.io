@@ -3,39 +3,138 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>FRXMA</title>
+<title>FRXMA: Neon Renk Nişancısı</title>
+<meta name="description" content="Kendi rengini em, diğerinden kaç. Tek parmakla oynanan neon nişancı roguelite.">
+<link rel="canonical" href="https://dokgi88.github.io/frxma/tr/">
+<link rel="alternate" hreflang="en" href="https://dokgi88.github.io/frxma/">
+<link rel="alternate" hreflang="ko" href="https://dokgi88.github.io/frxma/ko/">
+<link rel="alternate" hreflang="ja" href="https://dokgi88.github.io/frxma/ja/">
+<link rel="alternate" hreflang="zh-Hans" href="https://dokgi88.github.io/frxma/zh-hans/">
+<link rel="alternate" hreflang="zh-Hant" href="https://dokgi88.github.io/frxma/zh-hant/">
+<link rel="alternate" hreflang="es" href="https://dokgi88.github.io/frxma/es/">
+<link rel="alternate" hreflang="de" href="https://dokgi88.github.io/frxma/de/">
+<link rel="alternate" hreflang="fr" href="https://dokgi88.github.io/frxma/fr/">
+<link rel="alternate" hreflang="pt-BR" href="https://dokgi88.github.io/frxma/pt-br/">
+<link rel="alternate" hreflang="ru" href="https://dokgi88.github.io/frxma/ru/">
+<link rel="alternate" hreflang="th" href="https://dokgi88.github.io/frxma/th/">
+<link rel="alternate" hreflang="id" href="https://dokgi88.github.io/frxma/id/">
+<link rel="alternate" hreflang="vi" href="https://dokgi88.github.io/frxma/vi/">
+<link rel="alternate" hreflang="tr" href="https://dokgi88.github.io/frxma/tr/">
+<link rel="icon" href="../img/icon_192.png">
+<link rel="apple-touch-icon" href="../img/icon_192.png">
+<meta name="apple-itunes-app" content="app-id=6824770373">
+<meta name="theme-color" content="#07080f">
+<meta property="og:type" content="website">
+<meta property="og:title" content="FRXMA: Neon Renk Nişancısı">
+<meta property="og:description" content="Kendi rengini em, diğerinden kaç. Tek parmakla oynanan neon nişancı roguelite.">
+<meta property="og:url" content="https://dokgi88.github.io/frxma/tr/">
+<meta property="og:image" content="https://dokgi88.github.io/frxma/img/og_en.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <style>
-:root { color-scheme: dark; --bg:#07080f; --fg:#e8eaf4; --dim:#9aa3c0; --cyan:#33f4ff; --mag:#ff43b8; }
-body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.65 -apple-system, "Segoe UI", "Apple SD Gothic Neo", "Hiragino Sans", "PingFang SC", "Noto Sans", "Noto Sans KR", "Noto Sans Thai", sans-serif; }
-main { max-width:760px; margin:0 auto; padding:40px 20px 80px; }
+:root { color-scheme: dark; --bg:#07080f; --card:#0f1120; --line:#23264a; --fg:#e8eaf4; --dim:#9aa3c0; --cyan:#33f4ff; --mag:#ff43b8; }
+* { box-sizing:border-box; }
+html { -webkit-text-size-adjust:100%; }
+body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", "Apple SD Gothic Neo", "Hiragino Sans", "PingFang SC", "Noto Sans", "Noto Sans KR", "Noto Sans Thai", sans-serif; }
+body.home { background:radial-gradient(1200px 600px at 50% -10%, #1a0f3a 0%, rgba(7,8,15,0) 70%), var(--bg); }
+main { max-width:760px; margin:0 auto; padding:24px 16px 80px; }
+main.wide { max-width:1040px; }
+img, video { display:block; max-width:100%; }
 .logo { font-weight:800; letter-spacing:2px; line-height:1; }
 .logo .c { color:var(--cyan); text-shadow:0 0 18px rgba(51,244,255,.45); }
 .logo .m { color:var(--mag); text-shadow:0 0 18px rgba(255,67,184,.45); }
-.big { font-size:56px; letter-spacing:4px; margin-top:24px; }
 .small { font-size:28px; }
-.tag { color:var(--dim); letter-spacing:3px; font-size:13px; margin:10px 0 32px; }
 .langs { font-size:13px; color:var(--dim); margin:0 0 8px; line-height:2; }
 .langs a { color:var(--dim); margin-right:12px; text-decoration:none; white-space:nowrap; }
 .langs a.on { color:var(--cyan); }
-h1 { font-size:24px; margin:32px 0 4px; }
-h2 { font-size:17px; margin:26px 0 6px; color:var(--cyan); }
+.hero { text-align:center; padding:28px 0 8px; }
+.hero .mark { width:min(560px, 92%); height:auto; margin:0 auto; }
+.tag { color:var(--dim); letter-spacing:4px; font-size:13px; margin:4px 0 22px; }
+.head { display:flex; gap:14px; align-items:center; justify-content:center; text-align:left; margin:0 auto 14px; }
+.icon { width:72px; height:72px; border-radius:18px; flex:none; box-shadow:0 0 24px rgba(51,244,255,.25); }
+h1 { font-size:22px; line-height:1.3; margin:0; }
+.sub { color:var(--dim); margin:2px 0 0; }
+.promo { font-size:18px; max-width:640px; margin:10px auto 20px; }
+.get { display:flex; flex-wrap:wrap; gap:12px; justify-content:center; margin:0 0 32px; }
+.get a { display:inline-block; line-height:0; border-radius:10px; transition:transform .15s; }
+.get a:hover { transform:translateY(-2px); }
+.get img { height:52px; width:auto; }
+video.trailer { width:100%; aspect-ratio:16/9; border-radius:16px; border:1px solid var(--line); background:#000; box-shadow:0 0 40px rgba(51,244,255,.12); margin:0 0 28px; }
+.strip { display:flex; gap:14px; overflow-x:auto; scroll-snap-type:x mandatory; padding:4px 2px 12px; margin:0 0 20px; }
+.strip img { flex:none; width:min(240px, 62vw); height:auto; aspect-ratio:1320/2868; border-radius:18px; border:1px solid var(--line); scroll-snap-align:start; background:var(--card); }
+.lead { font-size:17px; margin:24px 0 6px; }
+.lead b { display:block; font-size:22px; letter-spacing:1px; margin-bottom:6px; background:linear-gradient(90deg, var(--cyan), var(--mag)); -webkit-background-clip:text; background-clip:text; color:transparent; }
+h2 { font-size:15px; letter-spacing:3px; margin:34px 0 12px; color:var(--cyan); }
+.policy h2 { font-size:17px; letter-spacing:0; margin:26px 0 6px; }
+.feat { list-style:none; padding:0; margin:0; display:grid; grid-template-columns:repeat(auto-fill, minmax(280px, 1fr)); gap:12px; }
+.feat li { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:14px 16px; }
+.feat li::before { content:""; display:block; width:28px; height:3px; border-radius:2px; margin-bottom:10px; background:linear-gradient(90deg, var(--cyan), var(--mag)); }
+.end { text-align:center; margin-top:44px; }
+.end .tag { margin-bottom:18px; }
+footer { margin-top:40px; padding-top:16px; border-top:1px solid var(--line); color:var(--dim); font-size:14px; display:flex; flex-wrap:wrap; gap:6px 18px; }
+footer a { color:inherit; }
 p { margin:0 0 12px; }
 .dim { color:var(--dim); }
 ul { padding-left:18px; }
 a { color:var(--cyan); overflow-wrap:anywhere; }
+@media (max-width:640px) { .get img { height:46px; } .promo { font-size:16px; } }
 </style>
 </head>
-<body>
-<main>
+<body class="home">
+<main class="wide">
 <nav class="langs"><a href="../" lang="en">English</a><a href="../ko/" lang="ko">한국어</a><a href="../ja/" lang="ja">日本語</a><a href="../zh-hans/" lang="zh-hans">简体中文</a><a href="../zh-hant/" lang="zh-hant">繁體中文</a><a href="../es/" lang="es">Español</a><a href="../de/" lang="de">Deutsch</a><a href="../fr/" lang="fr">Français</a><a href="../pt-br/" lang="pt-br">Português (Brasil)</a><a href="../ru/" lang="ru">Русский</a><a href="../th/" lang="th">ไทย</a><a href="../id/" lang="id">Bahasa Indonesia</a><a href="../vi/" lang="vi">Tiếng Việt</a><a class="on" href="../tr/" lang="tr">Türkçe</a></nav>
-<div class="logo big"><span class="c">FR</span>X<span class="m">MA</span></div>
+<section class="hero">
+<img class="mark" src="../img/logo.png" alt="FRXMA" width="1176" height="312">
 <div class="tag">X ALL FREQUENCIES</div>
-<p>Kendi rengini em, diğerinden kaç. Tek parmakla oynanan neon nişancı roguelite.</p>
-<ul>
-<li><a href="../privacy/tr/">Gizlilik Politikası</a></li>
-<li>İletişim: <a href="mailto:yeoreum.void@gmail.com">yeoreum.void@gmail.com</a></li>
+<div class="head"><img class="icon" src="../img/icon_192.png" alt="" width="72" height="72"><div><h1>FRXMA: Neon Renk Nişancısı</h1><p class="sub">Tek parmakla neon nişancı</p></div></div>
+<p class="promo">Kendi rengini em, diğerinden kaç ve dokunarak rengini değiştir. 20 gemi, 10 boss, 72 yükseltme — her oyunda yeni bir kurgu.</p>
+<div class="get"><a href="https://apps.apple.com/app/id6824770373"><img src="../img/badges/as_tr.svg" alt="Download on the App Store"></a><a href="https://play.google.com/store/apps/details?id=com.dokgi88.frxma"><img src="../img/badges/gp_tr.png" alt="Get it on Google Play"></a></div>
+</section>
+<video class="trailer" src="../video/trailer_en.mp4" poster="../img/og_en.jpg" controls muted playsinline loop preload="none"></video>
+<div class="strip">
+<img src="../img/shots/tr/1.jpg" alt="" loading="lazy" width="480" height="1043">
+<img src="../img/shots/tr/2.jpg" alt="" loading="lazy" width="480" height="1043">
+<img src="../img/shots/tr/3.jpg" alt="" loading="lazy" width="480" height="1043">
+<img src="../img/shots/tr/4.jpg" alt="" loading="lazy" width="480" height="1043">
+<img src="../img/shots/tr/5.jpg" alt="" loading="lazy" width="480" height="1043">
+<img src="../img/shots/tr/6.jpg" alt="" loading="lazy" width="480" height="1043">
+</div>
+<p class="lead"><b>KENDİ RENGİN SENİ HAYATTA TUTAR. DİĞERİ SENİ YERE SERER.</b>FRXMA, tek parmakla oynanan, hızlı tempolu neon bir nişancı roguelite'tır. Her merminin bir frekansı vardır. Senin renginle aynı mermiler emilir; kalkanın ve silahın olur. Diğer renk ölümcüldür. Rengini değiştirmek için dokun ve bütün ekran bir anda tersine dönsün.</p>
+<h2>NASIL OYNANIR</h2>
+<ul class="feat">
+<li>Hareket etmek için herhangi bir yerde sürükle. Rengini değiştirmek için dokun. Kontroller bu kadar.</li>
+<li>Prizma göstergesini doldurmak için kendi rengindeki mermileri em.</li>
+<li>Atışların, zıt renkteki düşmanlara iki kat hasar verir.</li>
+<li>Gösterge dolunca düşmanları parçalayan ve mermilerini ekrandan silen bir Prizma Patlaması salıver.</li>
+<li>Diğer renkteki mermilerin seni sıyırıp geçmesine izin ver, daha da hızlı dol.</li>
 </ul>
-<p class="dim">© 2026 Yeoreum</p>
+<h2>ÖZELLİKLER</h2>
+<ul class="feat">
+<li>Her biri kendi silahına sahip 20 gemi — lazerler, zincirleme şimşek, güdümlü füzeler, mayınlar, bumerang bıçaklar, ayna klonlar ve daha fazlası.</li>
+<li>Her oyunda sırası karışan 10 boss. Yeterince dayanırsan modifiye edilmiş olarak geri dönerler (MK II, MK III).</li>
+<li>72 yükseltme kartı — her seviyede birini seç ve her oyunda farklı bir gemi kur.</li>
+<li>Kristallerle alınan ve her gemi için ayrı tutulan 30 kalıcı yükseltme.</li>
+<li>Kısa ve yoğun oyunlar — her 95 saniyede bir boss, tam bir oyun yaklaşık 3 ila 6 dakika. Yarıda bırak, sonra devam et.</li>
+<li>5 zorluk seviyesi ve paleti 6 renge kadar genişleten 10 renk seviyesi.</li>
+<li>Kristal kazandıran günlük görevler.</li>
+</ul>
+<h2>HER OYUNCU İÇİN</h2>
+<ul class="feat">
+<li>Renk yardımı her renge kendine özgü bir şekil verir.</li>
+<li>Titreşim ve ekran sarsıntısı ayarlanabilir.</li>
+<li>Çevrimdışı oynanabilir.</li>
+<li>14 dil.</li>
+</ul>
+<h2>ADİL</h2>
+<ul class="feat">
+<li>Reklamlar isteğe bağlıdır ve yalnızca ödüllüdür: bir kart daha, bir kez dirilme ya da oyunun kristallerini ikiye katlama. Banner yok, zorunlu reklam yok.</li>
+<li>Tek isteğe bağlı satın alma "Tüm Gemileri Aç" — tüm gemiler oynayarak da açılabilir.</li>
+</ul>
+<section class="end">
+<img class="mark" src="../img/logo.png" alt="" width="1176" height="312" loading="lazy" style="width:min(320px,70%);margin:0 auto">
+<div class="tag">X ALL FREQUENCIES</div>
+<div class="get"><a href="https://apps.apple.com/app/id6824770373"><img src="../img/badges/as_tr.svg" alt="Download on the App Store"></a><a href="https://play.google.com/store/apps/details?id=com.dokgi88.frxma"><img src="../img/badges/gp_tr.png" alt="Get it on Google Play"></a></div>
+</section>
+<footer><a href="../privacy/tr/">Gizlilik Politikası</a><span>İletişim: <a href="mailto:yeoreum.void@gmail.com">yeoreum.void@gmail.com</a></span><span>© 2026 Yeoreum</span></footer>
 </main>
 </body>
 </html>
